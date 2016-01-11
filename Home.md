@@ -1,6 +1,6 @@
 ##VISITANTES
 ***
-### ****Módulos Necesarios (Dependencias)
+### *Módulos Necesarios (Dependencias)
 ***
 En la siguiente lista se mostrarán las diferentes dependencias con las que cuenta el módulo de Visitantes.
 ***

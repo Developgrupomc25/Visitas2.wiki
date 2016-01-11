@@ -18,6 +18,9 @@ Nobmre_view.xml: En este archivo contiene las vistas del módulo, dichas vistas 
         * Vista Formulario
         * Vista Calendario
         * Vista de árbol (En Lista)
-Nota:No se pueden Cambiar los documentos con terminación nombre.py y nombre_view.xml en conjunto con los nombres a los objetos.
 
-Nota: La carpeta del módulo debe tener el nombre de el mismo módulo y es así como se encontrará en el sistema para poder ser instalado.
+***
+
+**Nota:No se pueden Cambiar los documentos con terminación nombre.py y nombre_view.xml en conjunto con los nombres a los objetos.**
+
+**Nota: La carpeta del módulo debe tener el nombre de el mismo módulo y es así como se encontrará en el sistema para poder ser instalado.**
